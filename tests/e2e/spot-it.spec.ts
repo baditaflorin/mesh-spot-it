@@ -6,10 +6,14 @@ test("a correct symbol advances the shared race for another peer", async ({ brow
     storagePrefix: "mesh-spot-it",
   });
   try {
-    await expect(a.getByText("Find the one symbol shown on both cards, then select it.")).toBeVisible({
+    await expect(
+      a.getByText("Find the one symbol shown on both cards, then select it."),
+    ).toBeVisible({
       timeout: 15_000,
     });
-    await expect(b.getByText("Find the one symbol shown on both cards, then select it.")).toBeVisible({
+    await expect(
+      b.getByText("Find the one symbol shown on both cards, then select it."),
+    ).toBeVisible({
       timeout: 15_000,
     });
     await a.getByLabel("Your display name").fill("Ari");
